@@ -2150,5 +2150,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 134,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n3fpsch62s25",
+    "cid": "bafyreif56kptthzucujy5ynsfltsqc7kkwn6zvbptehcvizgaoskzegu7a",
+    "pair": [
+      "patterson",
+      "anthropic"
+    ],
+    "at": "2026-11-28T22:10:05.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
