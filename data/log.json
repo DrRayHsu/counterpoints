@@ -2241,6 +2241,10 @@
     ],
     "at": "2026-12-01T17:27:13.000Z",
     "mode": "random",
-    "votes": {}
+    "votes": {},
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0
   }
 ]
