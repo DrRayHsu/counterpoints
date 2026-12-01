@@ -2214,5 +2214,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 138,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n3lknbe2hr2b",
+    "cid": "bafyreigx5mhskgvzipdqutds73jnuhcqfrq5eu6yqb32aeajzfzznbfjoi",
+    "pair": [
+      "asimov",
+      "anthropic"
+    ],
+    "at": "2026-12-01T05:53:46.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
