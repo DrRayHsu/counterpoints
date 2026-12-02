@@ -2246,5 +2246,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 140,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n3otgaa3x72n",
+    "cid": "bafyreic6h6aaf2l5jcdwrxp2lavqivsswhbddqrzd7src3sce2wvpypqfi",
+    "pair": [
+      "birhane",
+      "bender"
+    ],
+    "at": "2026-12-02T13:08:51.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]

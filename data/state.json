@@ -1,8 +1,8 @@
 {
-  "n": 140,
+  "n": 141,
   "mode": "random",
   "notif_seen": "2026-11-29T22:20:56.902Z",
-  "last_report": "2026-11-25T09:54:01.000Z",
+  "last_report": "2026-12-02T13:08:51.000Z",
   "submissions_seen": [],
   "moods": [
     {
@@ -94,6 +94,16 @@
       "engagement": 3,
       "per_post": 0.21428571428571427,
       "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n34vbefzhx24"
+    },
+    {
+      "at": "2026-12-02T13:08:51.000Z",
+      "mood": "quiet",
+      "mode": "random",
+      "holds": 0,
+      "breaks": 0,
+      "engagement": 2,
+      "per_post": 0.15384615384615385,
+      "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n3otg7bsbt2t"
     }
   ]
 }
