@@ -2422,5 +2422,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 151,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n45rzz2pw62w",
+    "cid": "bafyreidvecgtura6vlcrni2ahl4hpxy6vgjizehk5kl7vscwwbt45xtzua",
+    "pair": [
+      "taney",
+      "anthropic"
+    ],
+    "at": "2026-12-08T11:54:04.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
