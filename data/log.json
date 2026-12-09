@@ -2454,5 +2454,17 @@
     "reposts": 0,
     "replies": 1,
     "quotes": 0
+  },
+  {
+    "n": 153,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n4afs2taw525",
+    "cid": "bafyreidoxfjimsa7yoawa7wqevybq6t36m7rqibilzoen75sy6dluovgla",
+    "pair": [
+      "patterson",
+      "cnbc"
+    ],
+    "at": "2026-12-09T12:52:52.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
