@@ -2593,6 +2593,10 @@
     ],
     "at": "2026-12-13T14:30:03.000Z",
     "mode": "random",
-    "votes": {}
+    "votes": {},
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0
   }
 ]
