@@ -2998,5 +2998,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 187,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n5kl5qkhpb2r",
+    "cid": "bafyreiahj2x6thojop3hb3efdei6rka4qnr5gvs6kfkzti6vomwlegx3dq",
+    "pair": [
+      "crawford",
+      "anthropic"
+    ],
+    "at": "2026-12-26T07:20:42.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
