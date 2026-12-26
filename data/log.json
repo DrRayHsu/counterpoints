@@ -3014,5 +3014,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 188,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n5ltthyqsh2p",
+    "cid": "bafyreihhz6vtkleswsel6vfre4msyvc7obzylqgie22zo46oqsouvwjcuy",
+    "pair": [
+      "sandoval",
+      "google"
+    ],
+    "at": "2026-12-26T19:28:41.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
