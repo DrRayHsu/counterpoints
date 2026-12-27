@@ -3030,5 +3030,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 189,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n5n3lsjali26",
+    "cid": "bafyreifnh67n7uhn7yjanhujvehk7iwgpsjvcerkychugv2pfxrpcqvvxi",
+    "pair": [
+      "wambalo",
+      "cnbc"
+    ],
+    "at": "2026-12-27T07:20:13.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
