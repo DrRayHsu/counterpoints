@@ -3142,5 +3142,17 @@
     "reposts": 0,
     "replies": 0,
     "quotes": 0
+  },
+  {
+    "n": 196,
+    "uri": "at://did:plc:ispxol4zzvhx4ur3fzuclucg/app.bsky.feed.post/3n5w4fmcy6s2u",
+    "cid": "bafyreiewrpjc7q3wevobcllopqlev5rx7hpn47ab63t5eihtjfooitfpym",
+    "pair": [
+      "aristotle-politics",
+      "birhane"
+    ],
+    "at": "2026-12-30T21:28:36.000Z",
+    "mode": "random",
+    "votes": {}
   }
 ]
