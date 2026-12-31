@@ -3185,6 +3185,10 @@
     ],
     "at": "2026-12-31T21:26:33.000Z",
     "mode": "random",
-    "votes": {}
+    "votes": {},
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0
   }
 ]
